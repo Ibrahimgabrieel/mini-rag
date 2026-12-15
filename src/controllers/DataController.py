@@ -36,7 +36,7 @@ class DataController(BaseController):
             new_file_path = os.path.join(
                 project_path, f"{random_filename}_{clean_filename}")
 
-        return new_file_path
+        return new_file_path, random_filename + "_" + clean_filename
 
     def get_clean_file_name(self, original_filename: str) -> str:
         # Remove any unwanted characters from the filename
